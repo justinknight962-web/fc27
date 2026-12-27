@@ -1,5 +1,5 @@
 [
-{"meta": true, "checked": "2026-12-27T09:39:00Z", "sources": ["FUTWIZ", "FUTFC", "FIFAUTeam"]},
+{"meta": true, "checked": "2026-12-27T10:03:00Z", "sources": ["FUTWIZ", "FUTFC"]},
 {"name": "Bukayo Saka 89 LW", "type": "Player", "cost": 172500, "ends": "2027-01-09T18:00:00Z", "squads": 3, "reward": "Winter Wildcards player", "sellable": false, "repeat": null, "added": "2026-12-26", "score": 300000, "need": null, "cheap": null, "fast": null},
 {"name": "Cavan Sullivan 87 RM", "type": "Player", "cost": 40300, "ends": "2027-01-02T18:00:00Z", "squads": 1, "reward": "Winter Wildcards player", "sellable": false, "repeat": null, "added": "2026-12-26", "score": 70000, "need": null, "cheap": null, "fast": null},
 {"name": "1 of 3 86+ Hero Player Pick", "type": "Upgrade", "cost": 46250, "ends": "2027-01-09T18:00:00Z", "squads": 1, "reward": "Base or Ultimate Scream Hero pick", "sellable": false, "repeat": "Repeatable", "added": "2026-12-26", "score": 80000, "need": null, "cheap": null, "fast": null},
