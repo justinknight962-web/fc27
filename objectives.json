@@ -1,5 +1,5 @@
 [
-{"meta": true, "checked": "2026-12-29T19:23:00Z", "sources": ["FUTMind"]},
+{"meta": true, "checked": "2026-12-30T07:03:00Z", "sources": ["FUTMind"]},
 {"name": "Transfer Market Milestone", "group": "Permanent", "ends": null, "coins": 15000, "reward": "15,000 coins and a coin boost", "sellable": false, "tasks": ["List 25 players, then 50", "Use Buy Now on 25 players, then 50"], "fast": "Buy 50 of the cheapest cards with Buy Now and list each one straight away. Both counts go up together.", "cheap": "Use 200-coin cards. If all 50 resell at 200, the tax costs you about 500 coins in total. Normal flips count too."},
 {"name": "Claim the Armband", "group": "Permanent", "ends": null, "coins": 500, "reward": "500 coins and a pick of 1 of 4 Squad Foundations players", "sellable": false, "tasks": ["Play 1 match in any mode"], "fast": "One match in the mode you find quickest.", "cheap": "Free with any squad."},
 {"name": "Welcome to Premier League Barclaysmen", "group": "Season", "ends": "2027-01-14T07:59:59Z", "coins": 0, "reward": "Premier League Starting XI Pack, coin boosts and an 82+ Premier League player", "sellable": false, "tasks": ["Play 1, then 3, then 5 matches in any mode"], "fast": "5 matches. They count toward Play 3 and Snowy Spoils too.", "cheap": "Free with any squad."},
