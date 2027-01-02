@@ -1,4 +1,5 @@
 [
-{"meta": true, "checked": "2027-01-01T19:23:00Z", "sources": ["FUTFC"]},
+{"meta": true, "checked": "2027-01-02T19:22:00Z", "sources": ["FUTMind", "FUTFC"]},
+{"name": "Spare high rated gold cards", "r": null, "version": null, "heat": "sell", "price": null, "was": null, "usual": null, "asof": "2027-01-02", "why": "SBCs you fill with high rated cards cost about 14% more on PC than the day before. If you have spares you can trade, check their price, because this is a better day to sell them than yesterday.", "src": "https://futmind.com/squad-building-challenges", "pf": null},
 {"name": "New Running Riot cards", "r": null, "version": null, "heat": "sell", "price": null, "was": null, "usual": null, "asof": "2027-01-01", "why": "They only came out on Friday 1 January and the promo runs until 8 January, so more copies are still coming. Wait for prices to settle before you buy one, and sell any you pack.", "src": "https://futfc.gg/fc-27-running-riot/", "pf": null}
 ]
